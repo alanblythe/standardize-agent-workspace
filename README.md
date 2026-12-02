@@ -1,11 +1,9 @@
 # Standardize Agent Workspace
 
-> [!IMPORTANT]  
-> This project is not provided by Google and does not come with any support or warranties. While the author is an employee at Google, this is a personal project and not an officially supported Google product. This project serves as a utility and reference implementation for standardizing AI coding agent workspaces across Claude Code, OpenAI Codex, and Antigravity.  
-> Though functional, you may wish to adapt the configuration and scripts to suit your organization's specific development environments.  
-
-> [!IMPORTANT]  
-> Accurate as of 10/22/2026  
+> [!IMPORTANT]
+> Accurate as of 10/22/2026.
+>
+> **Disclaimer:** I work for Google, but this is a personal open-source repository licensed under [Apache-2.0](LICENSE). This is not an officially supported Google product, and it is provided as-is without warranty.
 
 A universal developer skill and Python CLI that upgrades code repositories to the open **Linux Foundation Agentic AI Foundation (AAIF)** standard. 
 
